@@ -1,0 +1,22 @@
+# Flutter 构建产物
+源码/app_flutter/build/
+源码/app_flutter/.dart_tool/
+源码/app_flutter/.flutter-plugins
+源码/app_flutter/.flutter-plugins-dependencies
+
+# 打包好的安装包（体积大，可按 README 自行构建）
+安装包/*.apk
+
+# 数据库密码：只放在本机，不提交到仓库
+工具/db_password.txt
+
+# 后端缓存与上传文件
+源码/backend/__pycache__/
+源码/backend/uploads/*
+!源码/backend/uploads/.gitkeep
+
+# 未使用的平台脚手架（只保留 android / ios）
+源码/app_flutter/linux/
+源码/app_flutter/macos/
+源码/app_flutter/windows/
+源码/app_flutter/web/

@@ -1,0 +1,9 @@
+# 后端依赖清单：在项目虚拟环境里执行
+#   python -m pip install -r requirements.txt
+Flask==3.0.3
+PyMySQL==1.1.1
+bcrypt==4.1.3
+flask-cors==4.0.1
+cryptography==50.0.2
+# 云端（Render 等）用 gunicorn 作为 WSGI 启动器；本机直接 python app.py 即可
+gunicorn==22.0.0

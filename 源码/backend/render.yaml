@@ -1,0 +1,21 @@
+# Render 部署配置：连接 GitHub 仓库后自动构建并启动 Flask 后端
+# 数据库连接参数在 Render 后台 Environment 里配置（sync: false 表示不写进仓库）
+services:
+  - type: web
+    name: ya-an-xin-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_NAME
+        sync: false

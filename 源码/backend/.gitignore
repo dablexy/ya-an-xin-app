@@ -1,0 +1,19 @@
+# Python 虚拟环境与缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.Python
+
+# 本地环境变量（不要把密码提交进仓库）
+.env
+
+# 上传的药品图片：免费托管磁盘不持久，目录内容不入库，仅保留空目录
+uploads/*
+!uploads/.gitkeep
+
+# 系统文件
+.DS_Store
+Thumbs.db
