@@ -11,30 +11,21 @@
 
 ## 界面预览
 
-<table>
-<tr>
-<td align="center"><img src="docs/screenshots/elder-home.jpg" width="230"><br>老人端首页：倒计时提醒 + 一键打卡</td>
-<td align="center"><img src="docs/screenshots/child-home.jpg" width="230"><br>子女端首页：绑定老人、远程代管用药</td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screenshots/calendar.jpg" width="230"><br>用药日历：哪天吃了、哪天漏了</td>
-<td align="center"><img src="docs/screenshots/trend.jpg" width="230"><br>健康趋势：近 7 天依从率与血压</td>
-</tr>
-</table>
+<p align="center">
+<img src="docs/screenshots/elder-home.jpg" width="165" alt="老人端首页">&nbsp;
+<img src="docs/screenshots/child-home.jpg" width="165" alt="子女端首页">&nbsp;
+<img src="docs/screenshots/calendar.jpg" width="165" alt="用药日历">&nbsp;
+<img src="docs/screenshots/trend.jpg" width="165" alt="健康趋势">
+</p>
 
-<!-- more-shots -->
-更多界面：
+<p align="center">
+<img src="docs/screenshots/add-medicine.jpg" width="165" alt="添加药品">&nbsp;
+<img src="docs/screenshots/medicine-detail.jpg" width="165" alt="药品详情">&nbsp;
+<img src="docs/screenshots/bind-request.jpg" width="165" alt="绑定请求">&nbsp;
+<img src="docs/screenshots/record-bp.jpg" width="165" alt="记录血压">
+</p>
 
-<table>
-<tr>
-<td align="center"><img src="docs/screenshots/add-medicine.jpg" width="230"><br>添加药品：子女端录入名称、剂量、时间</td>
-<td align="center"><img src="docs/screenshots/medicine-detail.jpg" width="230"><br>药品详情：用法用量与拍照留档</td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screenshots/bind-request.jpg" width="230"><br>绑定请求：老人确认后子女才能代管</td>
-<td align="center"><img src="docs/screenshots/record-bp.jpg" width="230"><br>记录血压：随手记一条，进趋势图</td>
-</tr>
-</table>
+<p align="center"><sub>老人端首页 · 子女端首页 · 用药日历 · 健康趋势　|　添加药品 · 药品详情 · 绑定请求 · 记录血压</sub></p>
 
 
 两台手机（老人一台、子女一台）连同一个 WiFi，就能互相看到对方的药品和提醒。
