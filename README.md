@@ -9,6 +9,20 @@
 
 ---
 
+## 界面预览
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/elder-home.jpg" width="230"><br>老人端首页：倒计时提醒 + 一键打卡</td>
+<td align="center"><img src="docs/screenshots/child-home.jpg" width="230"><br>子女端首页：绑定老人、远程代管用药</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/calendar.jpg" width="230"><br>用药日历：哪天吃了、哪天漏了</td>
+<td align="center"><img src="docs/screenshots/trend.jpg" width="230"><br>健康趋势：近 7 天依从率与血压</td>
+</tr>
+</table>
+
+
 两台手机（老人一台、子女一台）连同一个 WiFi，就能互相看到对方的药品和提醒。
 数据全部存在这台电脑上，不上传任何云服务器，永久免费。
 
