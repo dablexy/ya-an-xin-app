@@ -22,6 +22,20 @@
 </tr>
 </table>
 
+<!-- more-shots -->
+更多界面：
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/add-medicine.jpg" width="230"><br>添加药品：子女端录入名称、剂量、时间</td>
+<td align="center"><img src="docs/screenshots/medicine-detail.jpg" width="230"><br>药品详情：用法用量与拍照留档</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/bind-request.jpg" width="230"><br>绑定请求：老人确认后子女才能代管</td>
+<td align="center"><img src="docs/screenshots/record-bp.jpg" width="230"><br>记录血压：随手记一条，进趋势图</td>
+</tr>
+</table>
+
 
 两台手机（老人一台、子女一台）连同一个 WiFi，就能互相看到对方的药品和提醒。
 数据全部存在这台电脑上，不上传任何云服务器，永久免费。
